@@ -5,6 +5,6 @@ Team #3 works on a [kaggle problem](https://www.kaggle.com/competitions/nlp-gett
 List of wiki's contents:
 1. [Choice of a model](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Choice-of-a-model)
 2. [Exploratory Data Analysis](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Exploratory-Data-Analysis)
-1. [3. Pre-preprocessing methods](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Pre-preprocessing-methods)
-1. [4. Preprocessing (vectorization)](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Preprocessing-(vectorization))
-1. [5. SCRUM](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/SCRUM)
+3. [Pre-preprocessing methods](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Pre-preprocessing-methods)
+4. [Preprocessing (vectorization)](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Preprocessing-(vectorization))
+5. [SCRUM](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/SCRUM)
