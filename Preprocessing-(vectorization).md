@@ -1,1 +1,1 @@
-TEXT
+![preprocessing (vectorization)](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/preprocessing%20(vectorization).PNG)
