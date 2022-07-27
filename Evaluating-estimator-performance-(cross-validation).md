@@ -1,0 +1,1 @@
+![cross-validation](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/cross-validation.PNG?raw=true)
