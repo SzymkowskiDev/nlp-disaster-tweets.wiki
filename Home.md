@@ -18,3 +18,4 @@ List of wiki's contents:
 5. [Evaluating performance (cross-validation)](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Evaluating-estimator-performance-(cross-validation))
 
 # Part II: Dashboard development
+description will appear here later
