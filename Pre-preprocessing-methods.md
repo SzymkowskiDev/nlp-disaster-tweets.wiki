@@ -1,1 +1,1 @@
-text goes here
+![pre-preprocessing methods](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/pre-preprocessing%20methods.PNG)
