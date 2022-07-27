@@ -13,4 +13,4 @@ List of wiki's contents:
 2. [Pre-preprocessing methods](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Pre-preprocessing-methods)
 3. [Preprocessing (vectorization)](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Preprocessing-(vectorization))
 4. [Choice of a model](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Choice-of-a-model)
-5. [Evaluating estimator performance (cross-validation)](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Evaluating-estimator-performance-(cross-validation))
+5. [Evaluating performance (cross-validation)](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Evaluating-estimator-performance-(cross-validation))
