@@ -1,1 +1,1 @@
-text goes here
+![EDA](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/input%20data.PNG)
