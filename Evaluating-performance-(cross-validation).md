@@ -1,5 +1,7 @@
 ![cross-validation](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/cross-validation.PNG?raw=true)
 
+# Performance metrics
+
 We use 4 metrics to evaluate the quality of classification:
 * precision
 * recall
