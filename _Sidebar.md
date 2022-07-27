@@ -3,4 +3,3 @@
 * [Exploratory Data Analysis](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Exploratory-Data-Analysis)
 * [Pre preprocessing methods](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Pre-preprocessing-methods)
 * [Preprocessing (vectorization)](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/Preprocessing-(vectorization))
-* [SCRUM](https://github.com/SzymkowskiDev/nlp-disaster-tweets/wiki/SCRUM)
