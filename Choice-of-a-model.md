@@ -1,1 +1,1 @@
-text
+![model](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/model.PNG)
