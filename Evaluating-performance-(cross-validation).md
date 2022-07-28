@@ -15,7 +15,7 @@ We also use:
 6. [📈 ROC](#-ROC)
 
 ## 📉 Accuracy
-Accuracy is simply the number of correct predictions divided by the total number of predictions. Values of accurace range from 0 to 1, where 1 would indicate a perfect model.
+Accuracy is simply the number of correct predictions divided by the total number of predictions. Values of accuracy range from 0 to 1, where 1 would indicate a perfect model.
 
 ![](https://miro.medium.com/max/545/1*zAyIjJJ731KMfASmw6Y3xw.gif)
 
