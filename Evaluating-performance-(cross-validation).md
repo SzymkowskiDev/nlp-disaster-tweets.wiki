@@ -3,7 +3,7 @@
 # Performance metrics
 
 We use 4 metrics to evaluate the quality of classification:
-* [accuracy](#-Accuracy)
+* [Accuracy](#-Accuracy)
 * [precision](##-Precision)
 * [recall](##-Recall-(also known as Sensitivity))
 * [F1](##-F1)
