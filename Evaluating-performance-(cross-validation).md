@@ -3,12 +3,12 @@
 # Performance metrics
 
 We use 4 metrics to evaluate the quality of classification:
-1. [🚀 How to run](#-How-to-run)
+1. [🚀 Accuracy](#-Accuracy)
 2. [👨‍💻 Contributing](#-Contributing)
 3. [📂 Directory Structure](#-Directory-Structure)
 4. [🔗 Related Projects](#-Related-Projects)
 
-## 🚀 How to run
+
 
 ## 👨‍💻 Contributing
 
@@ -28,7 +28,7 @@ We use 4 metrics to evaluate the quality of classification:
 
 Additionally, we take advantage of [ROC]() and [confusion-matrix]().
 
-# Accuracy
+## 🚀 Accuracy
 Accuracy is simply the number of correct predictions divided by the total number of predictions. Values of accurace range from 0 to 1, where 1 would indicate a perfect model.
 
 ![](https://miro.medium.com/max/545/1*zAyIjJJ731KMfASmw6Y3xw.gif)
