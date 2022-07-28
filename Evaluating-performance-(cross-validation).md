@@ -3,12 +3,12 @@
 # Performance metrics
 
 We use 4 metrics to evaluate the quality of classification:
-* accuracy
-* precision
-* recall
-* F1
+* [accuracy](##-Accuracy)
+* [precision](##-Precision)
+* [recall](##-Recall-(also known as Sensitivity))
+* [F1](##-F1)
 
-Additionally, we take advantage of ROC and confusion-matrix.
+Additionally, we take advantage of [ROC]() and [confusion-matrix]().
 
 ## Accuracy
 Accuracy is simply the number of correct predictions divided by the total number of predictions. Values of accurace range from 0 to 1, where 1 would indicate a perfect model.
