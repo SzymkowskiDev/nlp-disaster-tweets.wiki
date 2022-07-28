@@ -2,6 +2,13 @@
 
 # Performance metrics
 
+## Contents
+1. [🚀 How to run](#-How-to-run)
+2. [👨‍💻 Contributing](#-Contributing)
+
+
+## 🚀 How to run
+
 We use 4 metrics to evaluate the quality of classification:
 * [Accuracy](#-Accuracy)
 1. [Accuracy](#-Accuracy)
