@@ -2,14 +2,24 @@
 
 # Performance metrics
 
-## Contents
+We use 4 metrics to evaluate the quality of classification:
 1. [🚀 How to run](#-How-to-run)
 2. [👨‍💻 Contributing](#-Contributing)
-
+3. [📂 Directory Structure](#-Directory-Structure)
+4. [🔗 Related Projects](#-Related-Projects)
 
 ## 🚀 How to run
 
-We use 4 metrics to evaluate the quality of classification:
+## 👨‍💻 Contributing
+
+## 📂 Directory Structure
+
+## 🔗 Related Projects
+
+
+
+
+
 1. [Accuracy](#-Accuracy)
 1. [Accuracy](#-Accuracy)
 1. [Precision](#-Precision)
