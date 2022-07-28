@@ -12,7 +12,7 @@
 We use 4 metrics to evaluate the quality of classification:
 * [Accuracy](#-Accuracy)
 1. [Accuracy](#-Accuracy)
-* [precision](##-Precision)
+* [Precision](#-Precision)
 * [recall](##-Recall-(also known as Sensitivity))
 * [F1](##-F1)
 
@@ -25,7 +25,7 @@ Accuracy is simply the number of correct predictions divided by the total number
 
 ‼️ Warning, accuracy is a poor metric to assess classyfication results, when input data is imbalanced. Imbalanced data is one where one class is much larger than the other.
 
-## Precision
+# Precision
 Precision measures how good the model is at correctly identifying the positive class. In other words, out of all predictions for the positive class how many were actually correct? Using alone this metric for optimising a model we would be minimising the false positives.
 
 ![](https://miro.medium.com/max/644/1*BVEMuMJjgKvRb7k_2FCiYQ.png)
