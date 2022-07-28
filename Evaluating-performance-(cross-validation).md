@@ -34,16 +34,14 @@ The F1 score is the harmonic mean of precision and recall. The F1 score will giv
 
 ![f1](https://miro.medium.com/max/963/1*sr3qpeQwSmb6DZ2OEwiBOg.png)
 
-
 ## 📈 ROC
 # ROC
 The ROC (Receiver Operating Characteristics) curve is a plot of the performance of the model (a plot of the true positive rate and the false positive rate) at all classification thresholds.
 
-# AUC
-The AUC is the measurement of the entire two-dimensional area under the curve and as such is a measure of the performance of the model at all possible classification thresholds.
-
 ![roc and auc](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/ROC.PNG?raw=true)
 
+# AUC
+The AUC is the measurement of the entire two-dimensional area under the curve and as such is a measure of the performance of the model at all possible classification thresholds.
 
 ## 🧮 Confusion Matrix
 A confusion matrix is an extremely useful tool to observe in which way the model is wrong (or right!). It is a matrix that compares the number of predictions for each class that are correct and those that are incorrect. 
