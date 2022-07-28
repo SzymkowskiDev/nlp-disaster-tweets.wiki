@@ -2,44 +2,40 @@
 
 # Performance metrics
 
-We use 4 metrics to evaluate the quality of classification:
-1. [🚀 Accuracy](#-Accuracy)
-2. [👨‍💻 Precision](#-Precision)
-3. [📂 Recall](#-Recall)
-4. [🔗 F1](#-F1)
-5. [🔗 Confusion Matrix](#-Confusion-Matrix)
-6. [🔗 ROC](#-ROC)
+We make use of 4 metrics to evaluate the quality of classification:
 
-## 👨‍💻 Precision
-## 📂 Recall
-## 🔗 F1
+1. [📉 Accuracy](#-Accuracy)
+2. [📉 Precision](#-Precision)
+3. [📉 Recall](#-Recall)
+4. [📉 F1](#-F1)
 
-## 🔗 Confusion Matrix
-## 🔗 ROC
-Additionally, we take advantage of [ROC]() and [confusion-matrix]().
+We also use:
 
-## 🚀 Accuracy
+5. [🧮 Confusion Matrix](#-Confusion-Matrix)
+6. [📈 ROC](#-ROC)
+
+## 📉 Accuracy
 Accuracy is simply the number of correct predictions divided by the total number of predictions. Values of accurace range from 0 to 1, where 1 would indicate a perfect model.
 
 ![](https://miro.medium.com/max/545/1*zAyIjJJ731KMfASmw6Y3xw.gif)
 
 ‼️ Warning, accuracy is a poor metric to assess classyfication results, when input data is imbalanced. Imbalanced data is one where one class is much larger than the other.
 
-# Precision
+## 📉 Precision
 Precision measures how good the model is at correctly identifying the positive class. In other words, out of all predictions for the positive class how many were actually correct? Using alone this metric for optimising a model we would be minimising the false positives.
 
 ![](https://miro.medium.com/max/644/1*BVEMuMJjgKvRb7k_2FCiYQ.png)
 
-## Recall (also known as Sensitivity)
+## 📉 Recall
 Recall tell us how good the model is at correctly predicting all the positive observations in the dataset. However, it does not include information about the false positives.
 
-## F1
+## 📉 F1
 The F1 score is the harmonic mean of precision and recall. The F1 score will give a number between 0 and 1. If the F1 score is 1.0 this indicates perfect precision and recall. If the F1 score is 0 this means that either the precision or the recall is 0.
 
 ![f1](https://miro.medium.com/max/963/1*sr3qpeQwSmb6DZ2OEwiBOg.png)
 
 
-## ROC & AUC
+## 📈 ROC
 # ROC
 The ROC (Receiver Operating Characteristics) curve is a plot of the performance of the model (a plot of the true positive rate and the false positive rate) at all classification thresholds.
 
@@ -49,7 +45,7 @@ The AUC is the measurement of the entire two-dimensional area under the curve an
 ![roc and auc](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/ROC.PNG?raw=true)
 
 
-## Confusion matrix
+## 🧮 Confusion Matrix
 A confusion matrix is an extremely useful tool to observe in which way the model is wrong (or right!). It is a matrix that compares the number of predictions for each class that are correct and those that are incorrect. 
 
 In a confusion matrix, there are 4 numbers to pay attention to:
@@ -59,4 +55,3 @@ In a confusion matrix, there are 4 numbers to pay attention to:
 * False-negative: The number of positive observations the model incorrectly predicted as negative.
 
 ![confusion matrix](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/confusion_matrix.PNG?raw=true)
-
