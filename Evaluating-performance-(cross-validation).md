@@ -10,11 +10,11 @@
 ## 🚀 How to run
 
 We use 4 metrics to evaluate the quality of classification:
-* [Accuracy](#-Accuracy)
 1. [Accuracy](#-Accuracy)
-* [Precision](#-Precision)
-* [recall](##-Recall-(also known as Sensitivity))
-* [F1](##-F1)
+1. [Accuracy](#-Accuracy)
+1. [Precision](#-Precision)
+1. [recall](##-Recall-(also known as Sensitivity))
+1. [F1](##-F1)
 
 Additionally, we take advantage of [ROC]() and [confusion-matrix]().
 
