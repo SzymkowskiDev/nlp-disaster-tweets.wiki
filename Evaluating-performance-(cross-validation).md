@@ -4,28 +4,18 @@
 
 We use 4 metrics to evaluate the quality of classification:
 1. [🚀 Accuracy](#-Accuracy)
-2. [👨‍💻 Contributing](#-Contributing)
-3. [📂 Directory Structure](#-Directory-Structure)
-4. [🔗 Related Projects](#-Related-Projects)
+2. [👨‍💻 Precision](#-Precision)
+3. [📂 Recall](#-Recall)
+4. [🔗 F1](#-F1)
+5. [🔗 Confusion Matrix](#-Confusion-Matrix)
+6. [🔗 ROC](#-ROC)
 
+## 👨‍💻 Precision
+## 📂 Recall
+## 🔗 F1
 
-
-## 👨‍💻 Contributing
-
-## 📂 Directory Structure
-
-## 🔗 Related Projects
-
-
-
-
-
-1. [Accuracy](#-Accuracy)
-1. [Accuracy](#-Accuracy)
-1. [Precision](#-Precision)
-1. [recall](##-Recall-(also known as Sensitivity))
-1. [F1](##-F1)
-
+## 🔗 Confusion Matrix
+## 🔗 ROC
 Additionally, we take advantage of [ROC]() and [confusion-matrix]().
 
 ## 🚀 Accuracy
