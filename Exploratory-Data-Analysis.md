@@ -5,3 +5,6 @@ We have at our disposal multivariate data of qualitative type (when treating var
 In total we have a sample of 10,000.
 
 Missing values are found in column "keyword", where there were only 61 missing records (out of 10,000) and in the column "location", where a total of  2533 values were missing (over 25%).
+
+In the variable "location" there are 3341 distinct values.
+
