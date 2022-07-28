@@ -23,9 +23,7 @@ Precision measures how good the model is at correctly identifying the positive c
 ![](https://miro.medium.com/max/644/1*BVEMuMJjgKvRb7k_2FCiYQ.png)
 
 ## Recall (also known as Sensitivity)
-description here
-
-
+Recall tell us how good the model is at correctly predicting all the positive observations in the dataset. However, it does not include information about the false positives.
 
 ## F1
 The F1 score is the harmonic mean of precision and recall. The F1 score will give a number between 0 and 1. If the F1 score is 1.0 this indicates perfect precision and recall. If the F1 score is 0 this means that either the precision or the recall is 0.
@@ -33,9 +31,24 @@ The F1 score is the harmonic mean of precision and recall. The F1 score will giv
 ![f1](https://miro.medium.com/max/963/1*sr3qpeQwSmb6DZ2OEwiBOg.png)
 
 
-## ROC
-description here
+## ROC & AUC
+# ROC
+The ROC (Receiver Operating Characteristics) curve is a plot of the performance of the model (a plot of the true positive rate and the false positive rate) at all classification thresholds.
+
+# AUC
+The AUC is the measurement of the entire two-dimensional area under the curve and as such is a measure of the performance of the model at all possible classification thresholds.
+
+![roc and auc](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/ROC.PNG?raw=true)
+
 
 ## Confusion matrix
-description here
+A confusion matrix is an extremely useful tool to observe in which way the model is wrong (or right!). It is a matrix that compares the number of predictions for each class that are correct and those that are incorrect. 
+
+In a confusion matrix, there are 4 numbers to pay attention to:
+* True positives: The number of positive observations the model correctly predicted as positive.
+* False-positive: The number of negative observations the model incorrectly predicted as positive.
+* True negative: The number of negative observations the model correctly predicted as negative.
+* False-negative: The number of positive observations the model incorrectly predicted as negative.
+
+![confusion matrix](https://github.com/SzymkowskiDev/nlp-disaster-tweets/blob/master/assets/confusion_matrix.PNG?raw=true)
 
