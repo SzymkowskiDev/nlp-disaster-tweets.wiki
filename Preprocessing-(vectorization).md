@@ -18,7 +18,9 @@ To understand what `CountVectorizer()` does, let's imagine that we have the foll
 3. Ferret is a domestic animal too.
 
 The number of unique words appearing in the above pool of text is 12:
+
 (domestic, cat, is, of, genus, felis, dog, canis, ferret, a, animal, too)
+
 
 
  
