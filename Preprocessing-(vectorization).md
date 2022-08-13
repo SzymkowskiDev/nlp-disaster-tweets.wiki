@@ -54,7 +54,7 @@ href="file:///C:/Users/szymk/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 
 </html>
 
-And so the vectorized from of sentence "Domestic cat is of genus Felis." is 
+And so the vectorized form of the sentence "Domestic cat is of genus Felis." is: 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
