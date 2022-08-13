@@ -10,5 +10,7 @@ Examples of text vectorization methods are:
 * term frequency–inverse document frequency (tf-idf)
 
 # Count Vectorization
+We will transform text docs to matrix of token counts with `CountVectorizer` from scikit-learn module.
+
 
 # tf-idf
