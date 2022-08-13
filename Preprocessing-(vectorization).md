@@ -83,6 +83,6 @@ href="file:///C:/Users/szymk/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 
 </html>
 
-Such vector of numbers can now be handled by the classyfication model. 
+Such vector of numbers can now be handled by a classification model. 
 
 # tf-idf
