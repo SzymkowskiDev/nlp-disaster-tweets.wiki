@@ -12,5 +12,11 @@ Examples of text vectorization methods are:
 # Count Vectorization
 We will transform text docs to matrix of token counts with `CountVectorizer` from scikit-learn module.
 
+To understand what `CountVectorizer()` does, let's imagine that we have the following set of 3 text documents, that we wish to preprocess into numeric form:
+1. Domestic cat is of genus Felis.
+2. Dog is of genus canis.
+3. Ferret is a domestic animal too.
+
+ 
 
 # tf-idf
